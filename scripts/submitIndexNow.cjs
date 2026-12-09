@@ -43,7 +43,7 @@ function postIndexNow(targetHost, targetPath) {
 }
 
 async function main() {
-  console.log('Broadcasting 66 URLs to IndexNow (Bing, Yandex, Seznam, Naver)...');
+  console.log(`Broadcasting ${urls.length} URLs to IndexNow (Bing, Yandex, Seznam, Naver)...`);
   await postIndexNow('api.indexnow.org', '/indexnow');
   await postIndexNow('www.bing.com', '/indexnow');
   console.log('✅ IndexNow broadcast complete!');

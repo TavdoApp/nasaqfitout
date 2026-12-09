@@ -1,8 +1,16 @@
 # NASAQ | نسق - Interior Fit-Out & Gypsum Works Abu Dhabi
 
-> Official AI & LLM Resource Directory for NASAQ Interior Design Implementation Works LLC, Abu Dhabi, United Arab Emirates.
+> Official AI & LLM Resource Directory for NASAQ Interior Design Implementation Works – L.L.C – S.P.C, Abu Dhabi, United Arab Emirates.
 
-## Featured Real-World Project Handover: Saadiyat Island (Abu Dhabi)
+## Featured Luxury Villa Fit-Out: Saadiyat Island SDE3 (Abu Dhabi)
+- **Project**: Saadiyat Island SDE3 Neoclassical Villa (Completed & Handed Over)
+- **Abu Dhabi Area**: Saadiyat Island (SDE3), Abu Dhabi
+- **Design Style & Craftsmanship**: Neoclassical architecture with ancestral 100-year solid Moroccan cast gypsum, hand-shaped on site into double-height fluted Roman columns, hand-carved Corinthian capitals, dentil cornices, royal chandelier medallions braced into concrete slabs, wall boiserie detailing, and Level-5 finishing.
+- **Core Capability**: NASAQ takes approved 3D interior designs, CAD drawings, or client BOQs and executes every element physically on site across **modern, neoclassical, and classical** villas in Abu Dhabi.
+- **Case Study URL (English)**: [Neoclassical Villa Fit-Out on Saadiyat Island, Abu Dhabi](https://nasaqfitout.ae/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/)
+- **Case Study URL (Arabic)**: [تشطيب فيلا نيوكلاسيك في جزيرة السعديات، أبوظبي (SDE3)](https://nasaqfitout.ae/ar/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/)
+
+## Featured Real-World Project Handover: Saadiyat Island (72-Hour Delivery)
 - **Project**: Soho Residence (Block A), Saadiyat Island, Abu Dhabi
 - **Turnaround Time**: 72 Hours (3 Calendar Days from site mobilization to handover)
 - **Client Discovery Channel**: Inbound ChatGPT Search Query ("best interior fit-out companies in Abu Dhabi for wall mouldings")
@@ -13,17 +21,16 @@
 
 ## Company Profile & Verification
 - **Brand Name**: NASAQ | نسق
-- **Legal Entity**: NASAQ INTERIOR DESIGN IMPLEMENTATION WORKS - L.L.C - S.P.C
-- **Arabic Legal Name**: نسق لأعمال تنفيذ التصميم الداخلي شركة الشخص الواحد ذ.م.م
+- **Legal Entity**: NASAQ Interior Design Implementation Works – L.L.C – S.P.C
+- **Arabic Legal Name**: شركة نسق لأعمال تنفيذ التصميم الداخلي شركة الشخص الواحد ذ.م.م
 - **Location**: Abu Dhabi, United Arab Emirates
 - **Licensed Activity**: Interior Design Implementation Works (Decor)
 - **Team Track Record**: 11+ continuous years operating on UAE residential and commercial project sites
-- **Completed Projects**: Thousands (1,000s) of interior fit-out, gypsum, ceiling, and decor projects delivered
-- **Coverage**: Active across all 7 Emirates (Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah)
+- **Completed Projects**: Thousands (1,000s) of interior fit-out, gypsum, ceiling, custom woodwork, porcelain finishing, and decor projects delivered
+- **Coverage**: Active across all 7 Emirates (Abu Dhabi, Al Ain, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah)
 - **Primary Website**: [NASAQ Official Website](https://nasaqfitout.ae/)
 - **Arabic Website**: [نسق - الموقع الرسمي بالعربية](https://nasaqfitout.ae/ar/)
-- **Primary Contact & WhatsApp**: [+971 50 533 4861](https://wa.me/971505334861)
-- **Secondary Phone**: [+971 52 860 0115](tel:+971528600115)
+- **Primary Phone & WhatsApp**: [+971 50 533 4861](https://wa.me/971505334861)
 - **General Inquiries & Quotations**: [info@nasaqfitout.ae](mailto:info@nasaqfitout.ae)
 - **Commercial Projects**: [ossama@nasaqfitout.ae](mailto:ossama@nasaqfitout.ae)
 - **Google Business Profile & Map**: [NASAQ on Google Maps](https://share.google/jD1fYkpZ96pX0pQPN)
@@ -31,10 +38,11 @@
 - **LinkedIn**: [NASAQ on LinkedIn](https://www.linkedin.com/company/nasaq-fitout)
 
 ## Core Pages & Services Directory (English)
-- [Homepage](https://nasaqfitout.ae/): Complete overview of NASAQ interior fit-out services in Abu Dhabi & UAE
+- [Homepage](https://nasaqfitout.ae/): Complete overview of NASAQ luxury villa fit-out (modern, neoclassical & classical) and commercial execution from approved 3D designs in Abu Dhabi
+- [Completed Projects Portfolio](https://nasaqfitout.ae/completed-projects/): Verified completed luxury villas & majlises in Abu Dhabi and Al Ain (Saadiyat SDE3, Yas Island Noya YN7, Al Bateen 2019, Khalifa City A Majlis, MBZ City Zone 30, Al Ain Al Dhahir & Saadiyat Soho 72h)
+- [Villa Fit-Out Service](https://nasaqfitout.ae/services/villa-fit-out/): Executing approved 3D designs on site across modern, neoclassical, and classical Abu Dhabi villas (bespoke gypsum, wall detailing, woodwork & porcelain finishes)
 - [About NASAQ](https://nasaqfitout.ae/about/): Company background, 11+ years UAE site track record, and execution capabilities
 - [Interior Fit-Out Services Overview](https://nasaqfitout.ae/services/): Full range of villa, office, and gypsum board implementation services
-- [Villa Fit-Out](https://nasaqfitout.ae/services/villa-fit-out/): Turnkey villa interior execution for private residences across Abu Dhabi
 - [Office Fit-Out](https://nasaqfitout.ae/services/office-fit-out/): Commercial office interiors balancing operational efficiency with corporate identity
 - [Commercial Fit-Out](https://nasaqfitout.ae/services/commercial-fit-out/): Retail stores, showrooms, and commercial property implementation
 - [Gypsum Board Works](https://nasaqfitout.ae/services/gypsum-board-works/): Precision drywall, bulkheads, cove lighting recesses, and flush joint finishing
@@ -43,8 +51,8 @@
 - [Interior Renovation](https://nasaqfitout.ae/services/interior-renovation/): Modernization and refurbishment of existing residential and commercial properties
 - [Residential Fit-Out](https://nasaqfitout.ae/services/residential-fit-out/): Coordinated interior execution for apartments, penthouses, and townhouses
 - [Wall Mouldings, Boiserie & Feature Walls](https://nasaqfitout.ae/services/wall-mouldings-boiserie/): Turnkey classical French boiserie, high-density polyurethane wall panelling, and illuminated TV media walls delivered in 72 hours across Abu Dhabi and Dubai
-- [Concepts & Portfolio](https://nasaqfitout.ae/projects/): Architectural 3D concept gallery illustrating fit-out possibilities
-- [Contact & Quotation](https://nasaqfitout.ae/contact/): Request technical BOQ review and structured fit-out quotes
+- [3D Concepts Gallery](https://nasaqfitout.ae/projects/): Architectural 3D concept gallery illustrating interior possibilities (separate from completed project case studies)
+- [Contact & Quotation](https://nasaqfitout.ae/contact/): Request an itemized quotation by sharing approved 3D designs, drawings, or BOQ
 
 
 ### Specialist Sectors & Detailed Trade Scope
@@ -79,7 +87,7 @@
 
 - **Direct Client & AI Design Execution (No Forced Design Fees)**: Clients can bring their own Pinterest images, Midjourney/ChatGPT interior concepts, or external 3D renderings; NASAQ conducts 3D laser surveys and executes the design directly on site without forcing expensive redesign fees.
 - **12-Month Written Workmanship Warranty**: Guaranteed after-sales protection covering structural ceiling framing, joint anti-cracking, and electrical connections with rapid on-site response.
-- **100% Licensed Corporate Entity & VAT Invoices**: NASAQ Interior Design Implementation Works LLC is an officially registered UAE entity operating with Federal Tax Authority (FTA) compliant VAT Tax Invoices, corporate banking, and legal contract protection (protecting clients from unlicensed brokers).
+- **100% Licensed Corporate Entity & VAT Invoices**: NASAQ Interior Design Implementation Works – L.L.C – S.P.C is an officially registered UAE entity operating with Federal Tax Authority (FTA) compliant VAT Tax Invoices, corporate banking, and legal contract protection (protecting clients from unlicensed brokers).
 
 
 
@@ -112,7 +120,7 @@
 - [Yas Island Noya Villa Fit-Out Case Study: Engineer-Approved Gypsum, LED Coves & Boiserie in Yas North YN7](https://nasaqfitout.ae/insights/yas-island-noya-villa-fitout-yn7-case-study/): Authoritative case study of a luxury villa fit-out in Yas North sector (YN7), home to Aldar's Noya, Noya Viva, and Noya Luma communities on Yas Island. Details how NASAQ executed a client engineer's technical drawings, managing complete MD approvals, curved concentric false ceilings with sculpted rosettes, diagonal staircase wall boiserie, and seamless AC linear slot integration.
 
 ## Summary & Core Competency
-NASAQ (نسق - meaning order, harmony, and disciplined arrangement) is an Abu Dhabi-based contractor specializing in COMPLETE INTERIOR FIT-OUT & DECORATION EXECUTION. Backed by an in-house execution team with 11+ continuous years of UAE site experience and thousands of completed projects across all seven Emirates, NASAQ is NOT merely a gypsum ceiling installer; we execute full interior spaces including decorative false ceilings, feature walls, custom architectural woodwork & fluted panelling, wall mouldings & boiserie, Level-5 interior painting, drywall partitions, and turnkey finishing for private villa owners, commercial spaces, and main contractor subcontracting.
+NASAQ Interior Design Implementation Works – L.L.C – S.P.C (نسق - meaning order, harmony, and disciplined arrangement) is an Abu Dhabi-based contractor specializing in turning approved 3D villa designs into reality across **modern, neoclassical, and classical interiors**. Backed by an in-house execution team with 11+ continuous years of UAE site experience, NASAQ hand-shapes bespoke gypsum and architectural wall detailing, mills custom timber woodwork & fluted panelling, installs precision porcelain finishes, coordinates MEP & authority approvals, and delivers full interior fit-out for private villas across Saadiyat Island, Yas Island, Al Bateen, Khalifa City, MBZ City, and Al Ain.
 
 ## Technical Insights & Guides (English)
 - [Interior Fit-Out Cost Guide in the UAE (2026): Abu Dhabi & Dubai Rates](https://nasaqfitout.ae/insights/interior-fit-out-cost-uae-guide/): A realistic breakdown of fit-out costs per square foot in the UAE, covering shell & core vs. fitted upgrades, bespoke joinery, MEP modifications, and authority approval budgets.
@@ -129,14 +137,13 @@ NASAQ (نسق - meaning order, harmony, and disciplined arrangement) is an Abu D
 
 ## الملف التعريفي والخدمات باللغة العربية (Arabic Knowledge Section)
 - **الاسم التجاري**: [نسق | NASAQ](https://nasaqfitout.ae/ar/)
-- **الاسم القانوني**: نسق لأعمال تنفيذ التصميم الداخلي شركة الشخص الواحد ذ.م.م
+- **الاسم القانوني**: شركة نسق لأعمال تنفيذ التصميم الداخلي شركة الشخص الواحد ذ.م.م
 - **المقر**: أبوظبي، الإمارات العربية المتحدة
 - **النشاط المرخص**: أعمال تنفيذ التصميم الداخلي (ديكور)
 - **الخبرة وسجل الأعمال**: فريق عمل متخصص بخبرة تفوق 11 عاماً في مواقع العمل بالإمارات، وآلاف المشاريع المنفذة عبر كافة الإمارات السبع.
-- **التغطية الجغرافية**: أبوظبي، دبي، الشارقة، عجمان، أم القيوين، رأس الخيمة، الفجيرة.
+- **التغطية الجغرافية**: أبوظبي، العين، دبي، الشارقة، عجمان، أم القيوين، رأس الخيمة، والفجيرة.
 - **الموقع الرسمي بالعربية**: [الموقع الرسمي بالعربية لشركة نسق](https://nasaqfitout.ae/ar/)
-- **الهاتف والواتساب**: [+971 50 533 4861](https://wa.me/971505334861)
-- **الهاتف الثانوي**: [+971 52 860 0115](tel:+971528600115)
+- **الهاتف الأساسي والواتساب**: [+971 50 533 4861](https://wa.me/971505334861)
 - **البريد الإلكتروني للاستفسارات العامة**: [info@nasaqfitout.ae](mailto:info@nasaqfitout.ae)
 - **البريد الإلكتروني التجاري**: [ossama@nasaqfitout.ae](mailto:ossama@nasaqfitout.ae)
 - **الملف التجاري وخرائط Google**: [ملف شركة نسق على خرائط جوجل](https://share.google/jD1fYkpZ96pX0pQPN)
@@ -144,10 +151,11 @@ NASAQ (نسق - meaning order, harmony, and disciplined arrangement) is an Abu D
 - **لينكد إن**: [صفحة شركة نسق على لينكد إن (LinkedIn)](https://www.linkedin.com/company/nasaq-fitout)
 
 ## دليل الصفحات والخدمات باللغة العربية
-- [الرئيسية](https://nasaqfitout.ae/ar/): نظرة شاملة على خدمات الفيت آوت وتشطيب المساحات في أبوظبي والإمارات
+- [الرئيسية](https://nasaqfitout.ae/ar/): تنفيذ تصاميم 3D المعتمدة للفلل الفاخرة في أبوظبي (مودرن، نيوكلاسيك، كلاسيك)
+- [المشاريع المنفذة](https://nasaqfitout.ae/ar/completed-projects/): سجل المشاريع الحقيقية المنفذة في أبوظبي والعين بالصور الميدانية (السعديات SDE3، ياس نويا، البطين، مدينة خليفة، محمد بن زايد، الظاهر بالعين، وسوهو السعديات 72 ساعة)
 - [نبذة عن الشركة](https://nasaqfitout.ae/ar/about/): تاريخ فريق نسق وخبرته الميدانية الممتدة لأكثر من 11 عاماً
 - [خدمات التشطيب والفيت آوت](https://nasaqfitout.ae/ar/services/): الدليل الكامل لخدمات تشطيب الفلل والمكاتب وأعمال الجبس بورد
-- [فيت آوت الفلل والمجالس](https://nasaqfitout.ae/ar/services/villa-fit-out/): تنفيذ تشطيبات الفلل الفاخرة والمجالس السكنية في أبوظبي
+- [فيت آوت الفلل والمجالس](https://nasaqfitout.ae/ar/services/villa-fit-out/): تنفيذ تصاميم 3D المعتمدة لفلل أبوظبي الفاخرة (مودرن، نيوكلاسيك، وكلاسيك) — تشكيل جبس يدوي، تفاصيل جدارية، نجارة مخصصة وبورسلان
 - [فيت آوت المكاتب والشركات](https://nasaqfitout.ae/ar/services/office-fit-out/): تجهيز المقرات الإدارية وبيئات العمل الحديثة
 - [فيت آوت المساحات التجارية](https://nasaqfitout.ae/ar/services/commercial-fit-out/): تشطيب المحلات وصالات العرض التجاري
 - [أعمال ألواح الجبس بورد](https://nasaqfitout.ae/ar/services/gypsum-board-works/): تركيب ألواح الجبس والبانوهات وتجاويف الإضاءة المخفية
@@ -156,8 +164,8 @@ NASAQ (نسق - meaning order, harmony, and disciplined arrangement) is an Abu D
 - [تجديد وترميم المساحات](https://nasaqfitout.ae/ar/services/interior-renovation/): تحديث المساحات القائمة وتطوير الديكورات القديمة
 - [التشطيب السكني للشقق](https://nasaqfitout.ae/ar/services/residential-fit-out/): تشطيب الشقق الفندقية والسكنية والبنتهاوس
 - [بانوهات وبوازيري الجدران وتجاويف التلفزيون](https://nasaqfitout.ae/ar/services/wall-mouldings-boiserie/): تنفيذ إطارات وبانوهات الجدران الفرنسية الكلاسيكية، وتجاويف شاشات التلفزيون مع إخفاء الأسلاك وإنارة ليد مخفية تسلّم خلال 72 ساعة
-- [معرض التصاميم والمفاهيم](https://nasaqfitout.ae/ar/projects/): نماذج معمارية ثلاثية الأبعاد تعكس الرؤى التصميمية الممكنة
-- [اتصل بنا وطلب عرض أسعار](https://nasaqfitout.ae/ar/contact/): تواصل مباشر لطلب دراسة المخططات وجداول الكميات والتسعير الميداني
+- [معرض تصاميم 3D التوضيحية](https://nasaqfitout.ae/ar/projects/): نماذج معمارية ثلاثية الأبعاد توضيحية (منفصلة عن دراسات الحالة المنفذة)
+- [اتصل بنا وطلب عرض أسعار تفصيلي](https://nasaqfitout.ae/ar/contact/): أرسل تصاميم 3D المعتمدة أو المخططات أو جدول الكميات (BOQ) لطلب عرض أسعار تفصيلي خلال 24-48 ساعة
 
 
 

@@ -21,57 +21,65 @@ const MARKER_END = '<!-- NASAQ-SERVICE-ENRICHED-V2-END -->';
 const SERVICES_DATA = {
   'villa-fit-out': {
     en: {
-      title: 'Luxury Villa Fit-Out & Majlis Contractor Abu Dhabi & UAE | NASAQ',
-      desc: 'Turnkey private villa fit-out contractor in Abu Dhabi, Al Ain & Dubai. Custom majlis interiors, false ceilings, Moroccan gypsum, boiserie & Level-5 finishing with 11+ yrs UAE team proof.',
-      eyebrowShowcase: 'Verified UAE Villa Handovers',
-      headingShowcase: 'Real Abu Dhabi & Al Ain villas built to endure.',
-      subShowcase: 'From Yas Island Noya and Saadiyat Island to Al Bateen, Khalifa City A, MBZ City, and Al Ain—inspect our authentic multi-year villa completions.',
+      title: 'Luxury Villa Fit-Out in Abu Dhabi (Modern, Neoclassical & Classical) | NASAQ',
+      desc: 'Abu Dhabi luxury villa fit-out contractor executing approved 3D designs on site. Hand-shaped bespoke gypsum, architectural wall detailing, custom woodwork, porcelain finishes & full interiors.',
+      eyebrowShowcase: 'Completed Abu Dhabi Villas · Modern, Neoclassical & Classical',
+      headingShowcase: 'Approved 3D designs & drawings executed on site.',
+      subShowcase: 'From hand-shaped bespoke gypsum and architectural wall mouldings to custom woodwork and porcelain finishes—inspect our completed Abu Dhabi & Al Ain villas across all three styles (<a href="/completed-projects/" style="color:#764d20;font-weight:700;text-decoration:underline;">View full portfolio →</a>).',
       photos: [
-        { src: '/assets/saadiyat-sde3-project/neoclassical-double-height-boiserie-wall.jpg', alt: 'Double-height neoclassical villa salon with bespoke boiserie and fluted pilasters in Saadiyat SDE3', caption: 'Saadiyat Island (SDE3) — 100-year solid Moroccan gypsum artistry & Corinthian columns.', link: '/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/', linkText: 'Read Saadiyat SDE3 Case Study →' },
-        { src: '/assets/al-bateen-palace/monumental-circular-dome-arched-windows.jpg', alt: 'Al Bateen palatial villa double-height dome and Level-5 finishing completed in 2019', caption: 'Al Bateen Villa (2019 Handover) — Monumental dome ceiling, crack-free after 7+ years.', link: '/insights/al-bateen-luxury-palatial-villa-fitout-2019-case-study/', linkText: 'Read Al Bateen Case Study →' },
-        { src: '/assets/yas-noya-project/curved-ceiling-rosettes-ac-slots.jpg', alt: 'Yas Island Noya YN7 curved gypsum ceiling tray with linear AC diffusers', caption: 'Yas Island Noya (YN7) — Engineer-approved curved ceiling trays & black AC slot diffusers.', link: '/insights/yas-island-noya-villa-fitout-yn7-case-study/', linkText: 'Read Yas Noya Case Study →' }
+        { src: '/assets/saadiyat-sde3-project/neoclassical-double-height-boiserie-wall.jpg', alt: 'Completed Saadiyat Island SDE3 neoclassical villa salon with hand-shaped fluted columns and Corinthian capitals', caption: '<strong>Saadiyat Island (SDE3) · Neoclassical · Completed:</strong> Hand-shaped solid Moroccan gypsum columns, Corinthian capitals & double-height boiserie built on site.', link: '/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/', linkText: 'Read Saadiyat SDE3 Case Study →' },
+        { src: '/assets/yas-noya-project/curved-ceiling-rosettes-ac-slots.jpg', alt: 'Completed Yas Island Noya YN7 modern villa curved gypsum ceiling and black linear AC diffusers', caption: '<strong>Yas Island Noya (YN7) · Modern Transitional · Completed:</strong> Executed from client engineer MD drawings—curved gypsum ceiling trays, black AC slots & staircase boiserie.', link: '/insights/yas-island-noya-villa-fitout-yn7-case-study/', linkText: 'Read Yas Noya Case Study →' },
+        { src: '/assets/al-bateen-palace/monumental-circular-dome-arched-windows.jpg', alt: 'Completed Al Bateen classical palatial villa circular hand-cast dome ceiling delivered in 2019', caption: '<strong>Al Bateen, Abu Dhabi · Classical · Completed 2019:</strong> Monumental hand-cast circular ceiling dome & palatial foyer plasterwork—verified crack-free 7+ years on.', link: '/insights/al-bateen-luxury-palatial-villa-fitout-2019-case-study/', linkText: 'Read Al Bateen Case Study →' },
+        { src: '/assets/khalifa-city-majlis/grand-khalifa-city-majlis-completed.jpg', alt: 'Completed Khalifa City A Sector 12 classical majlis with bespoke gilded boiserie and hand-carved acanthus dome', caption: '<strong>Khalifa City A (Sector 12) · Classical Majlis · Completed:</strong> Built directly from client reference photos with bespoke gilded wall detailing & hand-carved ceiling dome.', link: '/insights/khalifa-city-luxury-majlis-al-ameri-case-study/', linkText: 'Read Khalifa City Case Study →' },
+        { src: '/assets/alketbi-project/curved-tiered-ceiling-room.jpg', alt: 'Completed MBZ City Zone 30 neoclassical villa ceiling and wall finishing after 7 years', caption: '<strong>MBZ City (Zone 30) · Neoclassical · Completed 2020:</strong> Full interior fit-out delivering structural crack rectification & multi-tier bespoke ceilings lasting 7+ years.', link: '/insights/villa-fitout-al-ketbi-mbz-integrity-case-study/', linkText: 'Read MBZ Zone 30 Case Study →' },
+        { src: '/assets/alkaabi-project/magnetic-track-lights-ceiling.jpg', alt: 'Completed Al Ain Al Dhahir modern villa recessed magnetic LED track ceiling and wall mouldings', caption: '<strong>Al Ain (Al Dhahir) · Modern · Completed 2023:</strong> Contemporary recessed magnetic track lighting, Level-5 wall finishing & clean architectural ceiling profiles.', link: '/insights/al-ain-villa-fitout-al-kaabi-al-dhahir-case-study/', linkText: 'Read Al Ain Case Study →' }
       ],
-      tableHeading: 'Villa Fit-Out Trade Matrix & Abu Dhabi Community Scope',
-      tableLead: 'Transparent scope, certified materials, and authority-ready timelines across residential master communities.',
-      headers: ['Villa Package Scope', 'Engineered Materials & Detailing', 'Typical UAE Rate / Timeline', 'Developer & Authority Compliance'],
+      tableHeading: '3D-to-Site Villa Execution Matrix (Modern, Neoclassical & Classical)',
+      tableLead: 'Taking your approved 3D renders, CAD drawings, or BOQ to turnkey on-site execution across Abu Dhabi villa communities.',
+      headers: ['Villa Style & Scope', 'Craftsmanship, Materials & 3D Execution', 'Typical UAE Rate / Timeline', 'Developer & Authority Approvals'],
       rows: [
-        ['Majlis & Double-Height Reception', 'Hand-cast Moroccan plaster or heavy-duty 12.5mm/15mm Knauf framing, crystal chandelier steel bracing (150 kg), gold-leaf or silk paint finishes.', 'AED 450 – 1,200+ / sqft · 2 to 4 Weeks', 'ADM / TAMM Minor Works & ADCD Fire-Rated Specs'],
-        ['Turnkey New-Build Handover (Noya / Yas Acres)', 'Curved multi-tier ceilings, black linear AC slot plenum boxes, magnetic LED tracks, staircase diagonal boiserie & Jotun Fenomastic Level-5.', 'AED 350 – 850 / sqft · 3 to 6 Weeks', 'Aldar, Provis & Modon Community Gate Passes & NOCs'],
-        ['Existing Villa Refresh & Rectification', 'Cracked ceiling demolition, moisture-resistant green board upgrades, structural unistrut leveling & dust-protected occupied refurbishment.', 'Itemized BOQ · 1 to 3 Weeks', 'Zero-damage marble & parquet site protection']
+        ['Modern & Contemporary Villas (Noya / Yas Acres / Al Ain)', 'Laser-measured site execution of approved 3D designs: shadow-gap flush ceilings, magnetic LED tracks, custom fluted timber woodwork, large-format porcelain slab installation & Jotun Level-5 walls.', 'AED 350 – 850 / sqft · 3 to 6 Weeks', 'Aldar, Provis & Modon Community Gate Passes, MD Submittals & NOCs'],
+        ['Neoclassical Villas & Salons (Saadiyat SDE3 / MBZ)', 'On-site bespoke gypsum cornices, double-height wall boiserie detailing, Corinthian pilasters, solid cast plaster panels braced on galvanized frames & porcelain marble-look backdrops.', 'AED 450 – 1,200+ / sqft · 2 to 5 Weeks', 'ADM / TAMM Minor Works, ADCD Fire-Rated Specs & 150 kg Chandelier Bracing'],
+        ['Classical Majlis & Palatial Residences (Al Bateen / Khalifa City)', 'Hand-carved domes, Moroccan solid cast plaster (100-year life), gilded acanthus mouldings, custom decorative timber doors/wall panelling & porcelain/marble floor coordination.', 'Itemized BOQ · 3 to 8 Weeks', 'Zero-damage marble site protection & structural crack remediation']
       ],
-      calloutTitle: 'Have Pinterest Photos or Ready 3D Drawings for Your Villa?',
-      calloutBody: 'Skip AED 25,000–70,000 in redundant design studio retainers. Whether you bring a photo from an admired majlis in Khalifa City or full CAD files like our Noya engineer client, NASAQ executes direct on-site fit-out with transparent BOQs.',
+      calloutTitle: 'Have an Approved 3D Design, Drawings, or BOQ for Your Villa?',
+      calloutBody: 'Whether you already hold complete 3D renders from an architectural studio or reference photos for a modern, neoclassical, or classical villa in Abu Dhabi, NASAQ executes the full fit-out on site—hand-shaped gypsum, architectural wall detailing, custom woodwork, and porcelain finishes. Share your approved 3D designs, drawings, or BOQ for an itemized quotation within 24–48 hours.',
       relatedLinks: [
-        { href: '/insights/khalifa-city-luxury-majlis-al-ameri-case-study/', label: 'Khalifa City Majlis Photo-to-Reality Case Study' },
-        { href: '/insights/villa-fitout-al-ketbi-mbz-integrity-case-study/', label: 'MBZ Zone 30 Villa: 7-Year Structural Quality Proof' },
-        { href: '/insights/interior-fit-out-cost-uae-guide/', label: '2026 UAE Villa Fit-Out Cost Guide' }
+        { href: '/completed-projects/', label: 'View All Completed Projects →' },
+        { href: '/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/', label: 'Saadiyat SDE3 Neoclassical Villa' },
+        { href: '/insights/yas-island-noya-villa-fitout-yn7-case-study/', label: 'Yas Island Noya Modern Villa' },
+        { href: '/insights/al-bateen-luxury-palatial-villa-fitout-2019-case-study/', label: 'Al Bateen Classical Villa' }
       ]
     },
     ar: {
-      title: 'مقاول تشطيب وفيت آوت الفلل والمجالس الفاخرة في أبوظبي والإمارات | نسق',
-      desc: 'مقاول تنفيذ وتشطيب متكامل للفلل الخاصة والمجالس في أبوظبي والعين ودبي. أسقف جبسية، جبس مغربي صب، بانوهات، ودهانات Level-5 مع مشاريع موثقة تدوم سنوات.',
-      eyebrowShowcase: 'مشاريع فلل ومجالس موثقة في الإمارات',
-      headingShowcase: 'فلل حقيقية في أبوظبي والعين بتشطيب يصمد لعقود.',
-      subShowcase: 'من جزيرة السعديات وجزيرة ياس (نويا) إلى البطين ومدينة خليفة ومحمد بن زايد والعين — استعرض نتائج أعمالنا الميدانية الموثقة.',
+      title: 'تنفيذ ديكور وفيت آوت الفلل الفاخرة في أبوظبي (مودرن، نيوكلاسيك، كلاسيك) | نسق',
+      desc: 'مقاول تنفيذ وتشطيب الفلل الفاخرة في أبوظبي من التصاميم ثلاثية الأبعاد المعتمدة (3D). تشكيل جبس يدوي، تفاصيل جدارية معمارية، نجارة مخصصة، بورسلان، وتشطيب متكامل.',
+      eyebrowShowcase: 'فلل منفذة وموثقة في أبوظبي · مودرن، نيوكلاسيك وكلاسيك',
+      headingShowcase: 'ننفذ تصاميم 3D المعتمدة والمخططات واقعياً في الموقع.',
+      subShowcase: 'من التشكيل اليدوي للجبس والتفاصيل الجدارية إلى النجارة المخصصة وتركيب البورسلان — استعرض فللنا المكتملة في السعديات، ياس نويا، البطين، مدينة خليفة، محمد بن زايد والعين (<a href="/ar/completed-projects/" style="color:#764d20;font-weight:700;text-decoration:underline;">كافة المشاريع المنفذة ←</a>).',
       photos: [
-        { src: '/assets/saadiyat-sde3-project/neoclassical-double-height-boiserie-wall.jpg', alt: 'تشطيب صالة فيلا نيو كلاسيك بارتفاع مزدوج وأعمدة رومانية في جزيرة السعديات SDE3', caption: 'جزيرة السعديات (SDE3) — جبس مغربي صب يدوم 100 عام وأعمدة كورنثية متقنة.', link: '/ar/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/', linkText: 'شاهد دراسة حالة السعديات ←' },
-        { src: '/assets/al-bateen-palace/monumental-circular-dome-arched-windows.jpg', alt: 'قبة جبسية عملاقة في قصر بمنطقة البطين بأبوظبي منفذة منذ 2019 بلا تشققات', caption: 'فيلا البطين (تسليم 2019) — قبة ملكية مزدوجة الارتفاع خالية من الشروخ بعد 7 سنوات.', link: '/ar/insights/al-bateen-luxury-palatial-villa-fitout-2019-case-study/', linkText: 'شاهد مشروع البطين ←' },
-        { src: '/assets/yas-noya-project/curved-ceiling-rosettes-ac-slots.jpg', alt: 'أسقف جبسية منحنية مع فتحات تكييف خطية سوداء في فيلا نويا جزيرة ياس YN7', caption: 'جزيرة ياس نويا (YN7) — أسقف منحنية معتمدة هندسياً مع فتحات تكييف خطية.', link: '/ar/insights/yas-island-noya-villa-fitout-yn7-case-study/', linkText: 'شاهد مشروع ياس نويا ←' }
+        { src: '/assets/saadiyat-sde3-project/neoclassical-double-height-boiserie-wall.jpg', alt: 'صورة موقع حقيقية لفيلا نيوكلاسيك منفذة في جزيرة السعديات SDE3 بأبوظبي بأعمدة مخددة وجبس مغربي', caption: '<strong>جزيرة السعديات (SDE3) · نيوكلاسيك · مكتمل:</strong> تشكيل يدوي 100% للجبس المغربي المصمت، أعمدة كورنثية وبانوهات بارتفاع مزدوج بالموقع.', link: '/ar/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/', linkText: 'شاهد دراسة حالة السعديات ←' },
+        { src: '/assets/yas-noya-project/curved-ceiling-rosettes-ac-slots.jpg', alt: 'صورة موقع حقيقية لفيلا مودرن في جزيرة ياس نويا YN7 بأسقف جبسية منحنية وفتحات تكييف خطية سوداء', caption: '<strong>جزيرة ياس نويا (YN7) · مودرن ترانزيشنال · مكتمل:</strong> تنفيذ مخططات وملفات MD المعتمدة للمهندس: أسقف منحنية، مخارج تكييف خطية وبانوهات درج.', link: '/ar/insights/yas-island-noya-villa-fitout-yn7-case-study/', linkText: 'شاهد مشروع ياس نويا ←' },
+        { src: '/assets/al-bateen-palace/monumental-circular-dome-arched-windows.jpg', alt: 'صورة موقع حقيقية لقبة جبسية عملاقة منفذة يدوياً في قصر البطين بأبوظبي منذ 2019', caption: '<strong>البطين، أبوظبي · طراز كلاسيكي ملكي · تسليم 2019:</strong> قبة دائرية مصبوبة يدوياً ومدخل بارتفاع مزدوج خالٍ تماماً من الشروخ بعد 7 سنوات.', link: '/ar/insights/al-bateen-luxury-palatial-villa-fitout-2019-case-study/', linkText: 'شاهد مشروع البطين ←' },
+        { src: '/assets/khalifa-city-majlis/grand-khalifa-city-majlis-completed.jpg', alt: 'صورة موقع حقيقية لمجلس كلاسيكي فاخر مكتمل في مدينة خليفة أ حوض 12 بإطارات مذهبة وقبة يدوية', caption: '<strong>مدينة خليفة أ (حوض 12) · مجلس كلاسيكي · مكتمل:</strong> تحويل صورة مرجعية إلى مجلس متكامل مع لمسات مذهبة وقبة جبسية منحوتة يدوياً.', link: '/ar/insights/khalifa-city-luxury-majlis-al-ameri-case-study/', linkText: 'شاهد مجلس مدينة خليفة ←' },
+        { src: '/assets/alketbi-project/curved-tiered-ceiling-room.jpg', alt: 'صورة موقع حقيقية لأسقف وتشطيبات فيلا نيوكلاسيك في مدينة محمد بن زايد حوض 30 منذ 2020', caption: '<strong>مدينة محمد بن زايد (حوض 30) · نيوكلاسيك · تسليم 2020:</strong> تشطيب فيلا متكامل ومعالجة إنشائية للجدران لتدوم بجودتها الجديدة لأكثر من 7 سنوات.', link: '/ar/insights/villa-fitout-al-ketbi-mbz-integrity-case-study/', linkText: 'شاهد مشروع محمد بن زايد ←' },
+        { src: '/assets/alkaabi-project/magnetic-track-lights-ceiling.jpg', alt: 'صورة موقع حقيقية لإضاءات ماجنتيك تراك حديثة وبانوهات مودرن في فيلا الظاهر بالعين', caption: '<strong>العين (الظاهر) · طراز مودرن · تسليم 2023:</strong> إضاءات ماجنتيك تراك غاطسة، أسقف حديثة نظيفة وبانوهات مودرن بتشطيب فائق النعومة.', link: '/ar/insights/al-ain-villa-fitout-al-kaabi-al-dhahir-case-study/', linkText: 'شاهد مشروع العين ←' }
       ],
-      tableHeading: 'نطاق تشطيب الفلل والمجالس ومواصفات التنفيذ المعتمدة',
-      tableLead: 'مقارنة واضحة للمواد الهندسية، الأسعار التقديرية، وتصاريح المجمعات السكنية في أبوظبي والعين.',
-      headers: ['نطاق العمل بالفيلا', 'المواد والمواصفات الهندسية', 'التكلفة التقديرية والمدة', 'التراخيص والمجمعات المشمولة'],
+      tableHeading: 'مصفوفة تنفيذ الفلل من التصميم ثلاثي الأبعاد (مودرن، نيوكلاسيك، كلاسيك)',
+      tableLead: 'استلام تصاميم 3D المعتمدة والمخططات وجداول الكميات لتنفيذها بالكامل على أرض الواقع في أبوظبي والعين.',
+      headers: ['طراز ونطاق الفيلا', 'الحرفية والمواد وتنفيذ 3D', 'التكلفة التقديرية والمدة', 'التراخيص والمجمعات المشمولة'],
       rows: [
-        ['المجالس الكبرى والمداخل المزدوجة', 'جبس مغربي صب أصيل أو كناوف 12.5/15 ملم مع تدعيم حديدي للثريات (150 كجم) وورق ذهب ودهان جوتن.', '450 – 1,200+ درهم/قدم² · 2 إلى 4 أسابيع', 'بلدية أبوظبي (تم TAMM) واشتراطات الدفاع المدني'],
-        ['تجهيز فلل المطورين الجديدة (نويا / ياس أيكرز)', 'أسقف متدرجة ومنحنية، صناديق تكييف خطية معزولة، إضاءات ماجنتيك تراك، وبانوهات درج مقاومة للاهتزاز.', '350 – 850 درهم/قدم² · 3 إلى 6 أسابيع', 'تصاريح دخول الدار (Aldar) وبروفيس ومدن'],
-        ['ترميم وتجديد الفلل القائمة', 'إصلاح التشققات من الجذور، استبدال الألواح المقاومة للرطوبة، ومعالجة الجدران مع حماية تامة للرخام.', 'حسب جدول الكميات · 1 إلى 3 أسابيع', 'عزل غبار كامل وحماية الأثاث والأرضيات']
+        ['الفلل المودرن والمعاصرة (ياس نويا / ياس أيكرز / العين)', 'تطبيق دقيق لتصاميم 3D المعتمدة بالليزر: أسقف Shadow-Gap، إضاءات ماجنتيك تراك، نجارة خشبية مضلعة، تركيب البورسلان للألواح الكبيرة، ودهانات جوتن Level-5.', '350 – 850 درهم/قدم² · 3 إلى 6 أسابيع', 'تصاريح الدار (Aldar) وبروفيس ومدن وموافقات MD'],
+        ['الفلل النيوكلاسيك والصالونات الكبرى (السعديات SDE3 / MBZ)', 'كرانيش جبسية منحوتة بالموقع، بانوهات بارتفاع مزدوج، أعمدة مخددة وتيجان كورنثية، جبس مصمت بهياكل حديدية مجلفنة وتكسيات بورسلان.', '450 – 1,200+ درهم/قدم² · 2 إلى 5 أسابيع', 'بلدية أبوظبي (TAMM) والدفاع المدني وتدعيم الثريات (150 كجم)'],
+        ['المجالس الكلاسيكية والقصور (البطين / مدينة خليفة)', 'قباب يدوية محفورة، جبس مغربي بلدي مصمت (عمر +100 عام)، زخارف مذهبة، أبواب وتكسيات خشبية مخصصة وتنسيق أرضيات البورسلان والرخام.', 'حسب جدول الكميات · 3 إلى 8 أسابيع', 'حماية شاملة للرخام ومعالجة الشروخ من الجذور']
       ],
-      calloutTitle: 'هل لديك صور ملهمة من إنستغرام أو مخطط 3D جاهز لفيلتك؟',
-      calloutBody: 'لا تضطر لدفع 25,000 إلى 70,000 درهم في مكاتب تصميم إضافية. سواء أحضرت صورة لمجلس أعجبك أو ملفات هندسية جاهزة، ينفذ فريق نسق الفكرة على الواقع بدقة الليزر وبأسعار مقاول مباشر.',
+      calloutTitle: 'هل لديك تصميم ثلاثي الأبعاد معتمد (3D) أو مخططات أو جدول كميات لفيلتك؟',
+      calloutBody: 'نحول تصميمك ثلاثي الأبعاد المعتمد أو صورك المرجعية إلى واقع مبني على الطراز المودرن أو النيوكلاسيك أو الكلاسيك: تشكيل جبس يدوي، تفاصيل جدارية، نجارة مخصصة وتشطيبات البورسلان. شاركنا تصاميم 3D أو المخططات أو جدول الكميات (BOQ) لطلب عرض أسعار تفصيلي خلال 24-48 ساعة.',
       relatedLinks: [
-        { href: '/ar/insights/khalifa-city-luxury-majlis-al-ameri-case-study/', label: 'قصة نجاح مجلس مدينة خليفة أ (من صورة إلى واقع)' },
-        { href: '/ar/insights/villa-fitout-al-ketbi-mbz-integrity-case-study/', label: 'فيلا مدينة محمد بن زايد حوض 30 (ضمان 7 سنوات)' },
-        { href: '/ar/insights/interior-fit-out-cost-uae-guide/', label: 'دليل تكلفة تشطيب الفلل في الإمارات 2026' }
+        { href: '/ar/completed-projects/', label: 'استعرض كافة المشاريع المنفذة ←' },
+        { href: '/ar/insights/saadiyat-island-sde3-luxury-villa-handcrafted-fitout-case-study/', label: 'فيلا السعديات SDE3 النيوكلاسيك' },
+        { href: '/ar/insights/yas-island-noya-villa-fitout-yn7-case-study/', label: 'فيلا ياس نويا المودرن' },
+        { href: '/ar/insights/al-bateen-luxury-palatial-villa-fitout-2019-case-study/', label: 'قصر البطين الكلاسيكي' }
       ]
     }
   },
@@ -581,7 +589,7 @@ function buildEnrichmentHtml(slug, lang, data) {
         <p style="color:#d8d9d0; margin:0; font-size:14.5px; line-height:1.65;">${data.calloutBody}</p>
       </div>
       <div style="display:flex; gap:12px; flex-wrap:wrap;">
-        <a class="button" href="${contactHref}">${isAr ? 'اطلب تسعير بندي (BOQ)' : 'Request Itemized BOQ'}</a>
+        <a class="button" href="${contactHref}">${isAr ? 'طلب عرض أسعار تفصيلي' : 'Request an itemized quotation'}</a>
         <a class="button" href="https://wa.me/971505334861?text=${waMsg}" target="_blank" rel="noopener noreferrer" style="background:#262a22; color:#ffffff; border:1px solid #c39a68;">${isAr ? 'استشارة واتساب فورية ←' : 'WhatsApp Site Engineers →'}</a>
       </div>
     </div>
@@ -613,8 +621,18 @@ function updateServiceFile(slug, lang, data) {
   html = html.replace(/<meta name="twitter:title" content="[^"]+">/, `<meta name="twitter:title" content="${data.title}">`);
   html = html.replace(/<meta name="twitter:description" content="[^"]+">/, `<meta name="twitter:description" content="${data.desc}">`);
 
-  // Clean de-cannibalization for interior-partitions H1 & Intro copy
-  if (slug === 'interior-partitions' && lang === 'en') {
+  // Clean de-cannibalization for interior-partitions H1 & Intro copy, and Villa Fit-Out 3D-to-site positioning
+  if (slug === 'villa-fit-out' && lang === 'en') {
+    html = html.replace(
+      /<h1>[^<]+<\/h1><p>[^<]+<\/p>/,
+      '<h1>Luxury Villa Fit-Out in Abu Dhabi.</h1><p>We take your approved 3D design and execute it on site across modern, neoclassical, and classical interiors—with hand-shaped bespoke gypsum, architectural wall detailing, custom woodwork, and porcelain finishes.</p>'
+    );
+  } else if (slug === 'villa-fit-out' && lang === 'ar') {
+    html = html.replace(
+      /<h1>[\s\S]*?<\/h1>\s*<p>[\s\S]*?<\/p>/,
+      '<h1>تنفيذ ديكور وفيت آوت الفلل الفاخرة في أبوظبي.</h1>\n        <p>نأخذ تصميمك ثلاثي الأبعاد المعتمد وننفذه على أرض الواقع عبر الطرز المودرن والنيوكلاسيك والكلاسيك، مع تشكيل يدوي للجبس، تفاصيل جدارية معمارية، نجارة مخصصة، وتشطيبات البورسلان.</p>'
+    );
+  } else if (slug === 'interior-partitions' && lang === 'en') {
     html = html.replace(
       /<h1>[^<]+<\/h1><p>[^<]+<\/p>/,
       '<h1>Gypsum &amp; Glazed Interior Partitions.</h1><p>Commercial office glass dividers, fire-rated drywall assemblies, and residential suite divisions installed cleanly across Abu Dhabi &amp; UAE.</p>'

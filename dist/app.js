@@ -6,6 +6,59 @@ menu?.addEventListener('click',()=>{
   menu.textContent=open?(isAr?'إغلاق':'Close'):(isAr?'القائمة':'Menu');
 });
 
+function trackEvent(eventName, targetUrl){
+  const payload = {
+    event: eventName,
+    page: window.location.pathname,
+    target: String(targetUrl || ''),
+    lang: document.documentElement.lang || 'en',
+    ts: Date.now()
+  };
+
+  try {
+    const key = 'nasaq_telemetry_counts';
+    const counts = JSON.parse(localStorage.getItem(key) || '{}');
+    counts[eventName] = (counts[eventName] || 0) + 1;
+    localStorage.setItem(key, JSON.stringify(counts));
+  } catch {}
+
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', eventName, {
+      page_path: payload.page,
+      target_url: payload.target
+    });
+  }
+  if (Array.isArray(window.dataLayer)) {
+    window.dataLayer.push({ event: eventName, ...payload });
+  }
+  if (navigator.sendBeacon) {
+    try {
+      const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
+      navigator.sendBeacon('/api/track', blob);
+    } catch {}
+  }
+}
+
+document.addEventListener('click', e => {
+  const link = e.target.closest('a');
+  if (!link) return;
+  const href = link.getAttribute('href') || '';
+  if (
+    href.includes('/completed-projects') ||
+    href.includes('/projects/') ||
+    href.includes('case-study')
+  ) {
+    trackEvent('project_page_click', href);
+  } else if (
+    href.includes('/contact/') ||
+    href.includes('wa.me/') ||
+    href.startsWith('tel:') ||
+    href.startsWith('mailto:')
+  ) {
+    trackEvent('quotation_inquiry_click', href);
+  }
+});
+
 let submitAction='whatsapp';
 document.querySelectorAll('#enquiry button[data-action]').forEach(btn=>{
   btn.addEventListener('click',()=>{
@@ -15,6 +68,7 @@ document.querySelectorAll('#enquiry button[data-action]').forEach(btn=>{
 
 document.querySelector('#enquiry')?.addEventListener('submit',e=>{
   e.preventDefault();
+  trackEvent('quotation_form_submit', submitAction);
   const data=new FormData(e.currentTarget);
   const name=data.get('name')||'';
   const phone=data.get('phone')||'';

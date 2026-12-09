@@ -1,15 +1,22 @@
 User-agent: *
 Allow: /
 
-# Googlebot & Bingbot
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-# Generative AI & Answer Engines (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 User-agent: PerplexityBot
@@ -21,5 +28,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-# Canonical Sitemap & LLM Knowledge File
 Sitemap: https://nasaqfitout.ae/sitemap.xml
