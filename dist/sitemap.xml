@@ -981,7 +981,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nasaqfitout.ae/completed-projects/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nasaqfitout.ae/ar/completed-projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nasaqfitout.ae/completed-projects/"/>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -1006,7 +1006,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nasaqfitout.ae/ar/completed-projects/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nasaqfitout.ae/completed-projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nasaqfitout.ae/completed-projects/"/>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -1024,6 +1024,45 @@
     <image:image>
       <image:loc>https://nasaqfitout.ae/assets/khalifa-city-majlis/grand-khalifa-city-majlis-completed.jpg</image:loc>
       <image:title>تشطيب مجلس كلاسيكي فاخر في مدينة خليفة أ أبوظبي</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://nasaqfitout.ae/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nasaqfitout.ae/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nasaqfitout.ae/ar/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nasaqfitout.ae/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://nasaqfitout.ae/assets/al-mushrif-custom-cornice/mushrif-ceiling-mockup-option-1.jpg</image:loc>
+      <image:title>Live 1:1 Hand-Run Solid Fibrous Gypsum Cornice Ceiling Mock-Up in Al Mushrif Abu Dhabi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasaqfitout.ae/assets/al-mushrif-custom-cornice/client-reference-neoclassical-cornice.jpg</image:loc>
+      <image:title>Client Reference Photo of Stepped Neoclassical Ceiling Cornice and Wall Boiserie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasaqfitout.ae/assets/al-mushrif-custom-cornice/four-custom-boiserie-banoh-profiles-scratch.jpg</image:loc>
+      <image:title>Four Bespoke Wall Boiserie Banoh Moulding Profiles Hand-Run From Scratch in Al Mushrif</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nasaqfitout.ae/ar/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nasaqfitout.ae/ar/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nasaqfitout.ae/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nasaqfitout.ae/insights/al-mushrif-custom-gypsum-cornice-boiserie-mockups-case-study/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://nasaqfitout.ae/assets/al-mushrif-custom-cornice/mushrif-ceiling-mockup-option-1.jpg</image:loc>
+      <image:title>عينة حية 1:1 لكورنيش جبس صب يدوي مركب على سقف الجبس الأخضر في المشرف أبوظبي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasaqfitout.ae/assets/al-mushrif-custom-cornice/four-custom-boiserie-banoh-profiles-scratch.jpg</image:loc>
+      <image:title>أربعة قطاعات بانوهات جدارية مصنّعة من الصفر بالجبس الصب في المشرف أبوظبي</image:title>
     </image:image>
   </url>
 </urlset>
