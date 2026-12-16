@@ -2,7 +2,7 @@
  * Sitewide Standards Polish & Case Study Alignment Script
  * - Unifies 6-item navigation links across ALL 68 EN/AR HTML files (Completed Projects + 3D Concepts)
  * - Unifies canonical EN & AR footers (exact legal NAP, +971 50 533 4861, Instagram, LinkedIn, Google Maps, Completed Projects)
- * - Upgrades all stylesheet links to /style.css?v=7 and /app.js?v=2 (inserting app.js where missing)
+ * - Upgrades all stylesheet links to /style.css?v=8 and /app.js?v=2 (inserting app.js where missing)
  * - Fixes white FAQ heading contrast bug on .section.pale pages
  * - Aligns distinct SEO titles, H1s, finished-site captions, style/status fields & itemized quotation CTAs on all 14 case studies
  */
@@ -157,7 +157,7 @@ for (const file of files) {
   html = html.replace(/<footer>[\s\S]*?<\/footer>/, isAr ? AR_FOOTER : EN_FOOTER);
 
   // 3. Cache-busted CSS & JS
-  html = html.replace(/\/style\.css(?:\?v=\d+)?/g, '/style.css?v=7');
+  html = html.replace(/\/style\.css(?:\?v=\d+)?/g, '/style.css?v=8');
   if (/<script src="\/app\.js(?:\?v=\d+)?" defer><\/script>/.test(html)) {
     html = html.replace(/<script src="\/app\.js(?:\?v=\d+)?" defer><\/script>/g, '<script src="/app.js?v=2" defer></script>');
   } else if (html.includes('</head>')) {
