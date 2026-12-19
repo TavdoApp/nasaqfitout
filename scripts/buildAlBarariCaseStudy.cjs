@@ -17,7 +17,7 @@ const HERO_ABS = `https://nasaqfitout.ae${HERO_IMG}`;
 const EN_FAQS = [
   {
     q: 'What exact interior fit-out scope did NASAQ execute at this Al Barari, Dubai villa?',
-    a: 'Working alongside the main construction contractor, NASAQ executed 100% of the built architectural interior fit-out visible across the residence (excluding loose furniture): double-height curved and fluted MDF/wood wall cladding, elevator-core and corridor panelling with concealed-hinge flush doors, sculpted curved gypsum ceilings with oval dark-mirror recesses, continuous black shadow-gap channels, chandelier structural bracing, the poolside bar architectural build, the backlit stone-and-fluted-wood private TV lounge, and Level-5 painting.'
+    a: 'Working alongside the main construction contractor, NASAQ executed all interior fit-out trades visible across the villa — everything except loose furniture: full double-height fluted and curved MDF/wood wall cladding (with concealed flush doors), complete architectural lighting (recessed trimless pinhole spots, linear tracks, concealed LED coves, backlit arches/panels, and chandelier bracing/installation), curved gypsum ceilings and oval dark-mirror recesses with continuous black shadow gaps, poolside bar and stone TV lounge architectural builds, and complete Level-5 interior painting.'
   },
   {
     q: 'Does NASAQ work as a specialist interior fit-out partner alongside main contractors and design studios in Dubai?',
@@ -40,7 +40,7 @@ const EN_FAQS = [
 const AR_FAQS = [
   {
     q: 'ما هو النطاق الدقيق لأعمال الفيت آوت التي نفذتها شركة نسق في فيلا البراري بدبي؟',
-    a: 'بالتعاون مع المقاول الرئيسي للمشروع، نفّذت شركة نسق 100% من أعمال الفيت آوت والتشطيب المعماري المبني الظاهر في الفيلا (باستثناء الأثاث المنفصل): التكسيات الجدارية المضلعة والمنحنية من MDF والقشرة الخشبية بارتفاع مزدوج، تكسية بئر المصعد والممرات مع الأبواب المخفية، الأسقف الجبسية المنحنية والتجاويف البيضاوية ذات المرايا الداكنة، قنوات الظل السوداء المتصلة (Shadow Gaps)، تدعيم الثريات، البناء المعماري لبار المسبح، جدار التلفاز الحجري والخشبي المضاء في الصالة الخاصة، ودهانات Level-5.'
+    a: 'بالتعاون مع المقاول الرئيسي للمشروع، نفّذت شركة نسق كافة خدمات الفيت آوت والتشطيب الداخلي الظاهرة في الفيلا — كل شيء باستثناء الأثاث المنفصل: التكسيات الجدارية المضلعة والمنحنية من MDF والخشب بارتفاع مزدوج مع الأبواب المخفية، أعمال الإضاءة والإنارة المعمارية الكاملة (سبوت لايت غاطسة بلا إطار، مسارات خطية، إنارة LED مخفية للبار والجدران والأسقف، وتدعيم وتركيب الثريات)، أعمال الجبس والأسقف المنحنية والتجاويف البيضاوية ذات المرايا الداكنة مع قنوات الظل السوداء، البناء المعماري للبار وصالة التلفاز الحجرية، وأعمال الدهانات الداخلية الكاملة بمستوى Level-5.'
   },
   {
     q: 'هل تعمل شركة نسق كشريك تنفيذ تخصصي مع المقاولين الرئيسيين ومكاتب التصميم في دبي؟',
@@ -108,7 +108,7 @@ function buildEnSchema() {
           url: 'https://nasaqfitout.ae/'
         },
         headline: 'Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai: Full Built Architectural Execution',
-        description: 'Private Al Barari, Dubai luxury modern villa case study: NASAQ executed 100% of the built architectural interior fit-out alongside the main contractor — double-height fluted & curved MDF wall cladding, oval dark-mirror curved gypsum ceilings, shadow gaps, poolside bar & backlit stone lounge.',
+        description: 'Private Al Barari, Dubai luxury modern villa case study: NASAQ executed all interior fit-out services alongside the main contractor — wall cladding, complete architectural lighting, curved gypsum ceilings, and full interior painting (everything except loose furniture).',
         inLanguage: 'en',
         mainEntityOfPage: EN_URL,
         datePublished: PUB_DATE,
@@ -204,7 +204,7 @@ function buildArSchema() {
           url: 'https://nasaqfitout.ae/ar/'
         },
         headline: 'تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي: تشطيب معماري متكامل بالتعاون مع المقاول الرئيسي',
-        description: 'دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق 100% من أعمال الفيت آوت المعماري المبني بالتعاون مع المقاول الرئيسي (باستثناء الأثاث المنفصل) — تكسيات خشبية وMDF مضلعة ومنحنية مزدوجة الارتفاع، أسقف جبسية بيضاوية ومنحنية بفواصل ظل، بار مطل على المسبح وصالة تلفاز حجرية مضاءة.',
+        description: 'دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق كافة خدمات الفيت آوت والتشطيب الداخلي بالتعاون مع المقاول الرئيسي — التكسيات الجدارية، الإضاءة المعمارية، أعمال الجبس والأسقف المنحنية، والدهانات الكاملة (كل شيء باستثناء الأثاث المنفصل).',
         inLanguage: 'ar',
         mainEntityOfPage: AR_URL,
         datePublished: PUB_DATE,
@@ -252,9 +252,9 @@ function buildArSchema() {
   }, null, 2);
 }
 
-const EN_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai | Full Built Execution | NASAQ</title><meta name="description" content="Private Al Barari, Dubai luxury modern villa case study: NASAQ executed 100% of the built architectural interior fit-out alongside the main contractor — double-height fluted &amp; curved MDF wall cladding, oval dark-mirror curved gypsum ceilings, shadow gaps, poolside bar &amp; backlit stone lounge."><meta name="theme-color" content="#181918"><link rel="canonical" href="${EN_URL}"><link rel="alternate" hreflang="en" href="${EN_URL}"><link rel="alternate" hreflang="ar" href="${AR_URL}"><link rel="alternate" hreflang="x-default" href="${EN_URL}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/favicon.png"><link rel="stylesheet" href="/style.css?v=8"><meta name="geo.region" content="AE-DU"><meta name="geo.placename" content="Al Barari, Dubai"><meta name="geo.position" content="25.0972;55.3175"><meta name="ICBM" content="25.0972, 55.3175"><meta property="og:type" content="article"><meta property="og:site_name" content="NASAQ | نسق"><meta property="og:locale" content="en_AE"><meta property="og:locale:alternate" content="ar_AE"><meta property="og:title" content="Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai | Full Built Execution | NASAQ"><meta property="og:description" content="Private Al Barari, Dubai luxury modern villa case study: NASAQ executed 100% of the built architectural interior fit-out alongside the main contractor — double-height fluted &amp; curved MDF wall cladding, sculpted curved gypsum ceilings, shadow gaps, poolside bar &amp; backlit stone lounge."><meta property="og:url" content="${EN_URL}"><meta property="og:image" content="${HERO_ABS}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai | Full Built Execution | NASAQ"><meta name="twitter:description" content="Private Al Barari, Dubai luxury modern villa case study: 100% of the built interior fit-out executed by NASAQ alongside the main construction contractor."><meta name="twitter:image" content="${HERO_ABS}"><script type="application/ld+json">
+const EN_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai | Full Built Execution | NASAQ</title><meta name="description" content="Private Al Barari, Dubai luxury modern villa case study: NASAQ executed all interior fit-out services alongside the main contractor — wall cladding, complete architectural lighting, curved gypsum ceilings, and full interior painting (everything except loose furniture)."><meta name="theme-color" content="#181918"><link rel="canonical" href="${EN_URL}"><link rel="alternate" hreflang="en" href="${EN_URL}"><link rel="alternate" hreflang="ar" href="${AR_URL}"><link rel="alternate" hreflang="x-default" href="${EN_URL}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/favicon.png"><link rel="stylesheet" href="/style.css?v=8"><meta name="geo.region" content="AE-DU"><meta name="geo.placename" content="Al Barari, Dubai"><meta name="geo.position" content="25.0972;55.3175"><meta name="ICBM" content="25.0972, 55.3175"><meta property="og:type" content="article"><meta property="og:site_name" content="NASAQ | نسق"><meta property="og:locale" content="en_AE"><meta property="og:locale:alternate" content="ar_AE"><meta property="og:title" content="Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai | Full Built Execution | NASAQ"><meta property="og:description" content="Private Al Barari, Dubai luxury modern villa case study: NASAQ executed all interior fit-out services alongside the main contractor — wall cladding, complete architectural lighting, curved gypsum ceilings, and full interior painting (everything except loose furniture)."><meta property="og:url" content="${EN_URL}"><meta property="og:image" content="${HERO_ABS}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai | Full Built Execution | NASAQ"><meta name="twitter:description" content="Private Al Barari, Dubai luxury modern villa case study: 100% of the built interior fit-out executed by NASAQ alongside the main construction contractor."><meta name="twitter:image" content="${HERO_ABS}"><script type="application/ld+json">
 ${buildEnSchema()}
-</script><script src="/app.js?v=2" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="/" aria-label="NASAQ home"><img src="/assets/logo.svg" alt="NASAQ نسق approved logo" width="500" height="500"></a><nav aria-label="Main navigation"><a href="/services/">Services</a><a href="/completed-projects/">Completed Projects</a><a href="/projects/">3D Concepts</a><a href="/insights/">Insights</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><a class="lang-switch" href="/ar/insights/${SLUG}/" aria-label="النسخة العربية">العربية</a><a class="navcta" href="https://wa.me/971505334861?text=Hello%20NASAQ%2C%20I%20saw%20your%20Al%20Barari%20Dubai%20modern%20villa%20fit-out%20case%20study%20and%20would%20like%20to%20discuss%20a%20project.">Discuss your project</a><button id="menu" aria-label="Open navigation" aria-expanded="false">Menu</button></header><main id="main"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/insights/">Insights</a> / <span>Al Barari, Dubai Luxury Modern Villa Fit-Out</span></div><article class="article-container"><div class="article-header"><span class="article-badge">Al Barari, Dubai · Ultra-Luxury Modern Villa · Full Built Fit-Out Execution</span><h1>Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai: Full Built Architectural Execution</h1><div class="article-meta-row"><span>By NASAQ Engineering &amp; Site Execution Team</span><span>•</span><span>8 min read</span><span>•</span><span>Al Barari, Dubai</span><span>•</span><span>Published Dec 2026</span></div></div><img class="article-featured-img" src="${HERO_IMG}" alt="Completed double-height modern luxury living room in Al Barari Dubai featuring curved fluted wood wall cladding around the elevator core, full-height fluted TV wall, mezzanine void, and sculpted gypsum ceiling" width="900" height="1200" style="max-height:580px;object-fit:cover;" loading="eager"><p class="nasaq-hero-caption" style="font-size:13px;color:#62635d;margin:-18px 0 24px 0;line-height:1.55;"><strong>Completed Site Photo — Private Residence, Al Barari, Dubai:</strong> Double-height living hall showcasing 100% built architectural interior fit-out executed by NASAQ alongside the main construction contractor (excluding loose furniture) — curved fluted MDF/wood wall cladding wrapping the two-level elevator core, full-height fluted TV media wall, sculpted curved ceiling transitions, and recessed lighting.</p><div class="article-content">
+</script><script src="/app.js?v=2" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="/" aria-label="NASAQ home"><img src="/assets/logo.svg" alt="NASAQ نسق approved logo" width="500" height="500"></a><nav aria-label="Main navigation"><a href="/services/">Services</a><a href="/completed-projects/">Completed Projects</a><a href="/projects/">3D Concepts</a><a href="/insights/">Insights</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><a class="lang-switch" href="/ar/insights/${SLUG}/" aria-label="النسخة العربية">العربية</a><a class="navcta" href="https://wa.me/971505334861?text=Hello%20NASAQ%2C%20I%20saw%20your%20Al%20Barari%20Dubai%20modern%20villa%20fit-out%20case%20study%20and%20would%20like%20to%20discuss%20a%20project.">Discuss your project</a><button id="menu" aria-label="Open navigation" aria-expanded="false">Menu</button></header><main id="main"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/insights/">Insights</a> / <span>Al Barari, Dubai Luxury Modern Villa Fit-Out</span></div><article class="article-container"><div class="article-header"><span class="article-badge">Al Barari, Dubai · Ultra-Luxury Modern Villa · Full Built Fit-Out Execution</span><h1>Ultra-Luxury Modern Villa Fit-Out in Al Barari, Dubai: Full Built Architectural Execution</h1><div class="article-meta-row"><span>By NASAQ Engineering &amp; Site Execution Team</span><span>•</span><span>8 min read</span><span>•</span><span>Al Barari, Dubai</span><span>•</span><span>Published Dec 2026</span></div></div><img class="article-featured-img" src="${HERO_IMG}" alt="Completed double-height modern luxury living room in Al Barari Dubai featuring curved fluted wood wall cladding around the elevator core, full-height fluted TV wall, mezzanine void, and sculpted gypsum ceiling" width="900" height="1200" style="max-height:580px;object-fit:cover;" loading="eager"><p class="nasaq-hero-caption" style="font-size:13px;color:#62635d;margin:-18px 0 24px 0;line-height:1.55;"><strong>Completed Site Photo — Private Residence, Al Barari, Dubai:</strong> Double-height living hall showcasing all interior finishing trades executed by NASAQ alongside the main construction contractor — <strong>wall cladding, complete architectural lighting, curved gypsum works, and full interior painting (everything except loose furniture)</strong>.</p><div class="article-content">
 
       <!-- Executive Project Summary Card -->
       <div class="callout" style="background:#222321;color:#fff;border-color:var(--bronze);margin-bottom:35px;">
@@ -267,12 +267,12 @@ ${buildEnSchema()}
           <div><strong style="color:#fff;">Architectural Style:</strong> Ultra-Luxury Contemporary / Soft-Curve Minimalism</div>
           <div><strong style="color:#fff;">Contract Structure:</strong> Specialist Fit-Out Execution Alongside Main Construction Contractor</div>
           <div><strong style="color:#fff;">Discretion Policy:</strong> Private Residence (Homeowner &amp; Main Contractor Identities Confidential)</div>
-          <div><strong style="color:#fff;">Exact Built Scope:</strong> 100% of built interior architecture visible on site (excluding loose furniture): double-height fluted &amp; curved MDF/wood cladding, concealed doors, sculpted curved gypsum ceilings, oval dark-mirror recesses, black shadow-gap channels, poolside bar build, backlit stone TV lounge &amp; Level-5 painting</div>
+          <div><strong style="color:#fff;">Exact Built Scope:</strong> All interior fit-out services executed on site — <strong>Wall Cladding, Architectural Lighting, Gypsum Works &amp; Full Interior Painting</strong> (everything visible except loose furniture): double-height fluted &amp; curved MDF/wood cladding, concealed doors, sculpted curved gypsum ceilings, oval dark-mirror recesses, black shadow-gap channels, recessed &amp; concealed LED lighting, chandelier bracing, poolside bar build, backlit stone TV lounge &amp; Level-5 painting</div>
           <div><strong style="color:#fff;">Execution Team:</strong> NASAQ team — 11 years experience under Ossama Tbili&#39;s lead · Registered Abu Dhabi Government supplier (ADGPG Supplier No. 208229)</div>
         </div>
       </div>
 
-      <p class="article-lead">In Dubai’s ultra-prime villa communities such as <strong>Al Barari</strong>, luxury is judged by what happens where two surfaces meet: a curved fluted timber elevation wrapping a double-height elevator core without a single open miter, a razor-thin black shadow gap bending seamlessly around a sculpted gypsum ceiling bulkhead, or a monumental oval mirror recess engineered cleanly above a poolside dining gallery. On this private residence in Al Barari, NASAQ partnered alongside the main construction contractor to execute <strong>100% of the built architectural interior fit-out</strong> (excluding loose furniture).</p>
+      <p class="article-lead">In Dubai’s ultra-prime villa communities such as <strong>Al Barari</strong>, luxury is judged by what happens where every finishing trade meets: a curved fluted timber elevation wrapping a double-height elevator core without a single open miter, a razor-thin black shadow gap bending seamlessly around a sculpted gypsum ceiling bulkhead, warm architectural lighting washing across honed stone and curved arches, and flawlessly smooth painted plaster under direct poolside daylight. On this private residence in Al Barari, NASAQ partnered alongside the main construction contractor to execute <strong>all interior fit-out services — wall cladding, complete architectural lighting, curved gypsum works, and full interior painting — everything except loose furniture</strong>.</p>
 
       <p>NASAQ’s positioning is clear: <strong>full fit-out execution — specialists in classical and art works</strong>. While many Abu Dhabi and Dubai clients first discover NASAQ through our hand-carved Moroccan gypsum columns and classical majlises, this Al Barari villa proves the exact same in-house site craftsmanship applied to <strong>ultra-modern architectural luxury</strong> — executing approved drawings, 3D designs, and BOQ details with millimeter laser discipline from bare structure to spotless handover.</p>
 
@@ -330,41 +330,48 @@ ${buildEnSchema()}
         </div>
       </div>
 
-      <h2>4. Built Architectural Scope Matrix (Al Barari, Dubai Residence)</h2>
+      <h2>4. Complete Architectural Lighting &amp; Level-5 Interior Painting Across Every Zone</h2>
+      <p>Delivering an ultra-modern villa without visual clashes requires one accountable team managing <strong>gypsum, wall cladding, lighting, and painting together</strong> rather than splitting trades across disconnected subcontractors. At this Al Barari residence, NASAQ executed the complete architectural lighting integration and full interior painting package from bare plasterboard to final handover:</p>
+      <ul style="padding-left:20px;font-size:15.5px;color:#333;line-height:1.85;margin-bottom:28px;">
+        <li><strong>Complete Architectural Lighting Execution:</strong> Trimless recessed pinhole ceiling spotlights aligned to exact millimeter grids, continuous black linear shadow-gap lighting channels, concealed warm 2700K/3000K LED coves behind the poolside marble arch, dark hallway accent panel, and private lounge fluted panelling, plus slab-braced suspension and installation for both cascading double-height and sculpted glass dining chandeliers.</li>
+        <li><strong>Full Interior Painting &amp; Level-5 Surface Finishing:</strong> Fiberglass mesh joint reinforcement, multi-coat full-surface Level-5 plaster skimming across every curved ceiling soffit, oval recess, bulkhead, and corridor wall, alkali-resistant priming, and uniform sprayed matte architectural paint finishes verified under harsh grazing sunlight from the floor-to-ceiling pool glazing.</li>
+      </ul>
+
+      <h2>5. Full Trade Execution Matrix (Al Barari, Dubai Residence)</h2>
       <div class="data-table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Interior Zone</th>
-              <th>Built Elements Executed by NASAQ</th>
+              <th>Trade / Interior Zone</th>
+              <th>All Services Executed by NASAQ (Everything Except Loose Furniture)</th>
               <th>Technical Execution Focus</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Double-Height Main Hall &amp; Mezzanine</strong></td>
-              <td>Full-height fluted &amp; curved MDF/wood TV wall, two-level curved elevator-core cladding, shadow-divided upper mezzanine panelling, circular dark-mirror chandelier recess &amp; bracing.</td>
-              <td>Laser plumb alignment across two floor levels, seamless radiused wood corners, and concealed TV/power conduits.</td>
+              <td><strong>Wall Cladding &amp; Concealed Doors</strong></td>
+              <td>Double-height fluted &amp; curved MDF/wood TV wall, two-level curved elevator-core cladding, shadow-divided mezzanine panelling, curved corridor cladding &amp; concealed-hinge flush doors.</td>
+              <td>Laser plumb alignment across two floor levels, seamless radiused wood corners, and hidden fixings.</td>
             </tr>
             <tr>
-              <td><strong>Dining Gallery &amp; Open-Plan Ceilings</strong></td>
-              <td>Sculpted curved gypsum bulkheads, elliptical dark-mirror ceiling recess, continuous curved-corner black shadow-gap channels, recessed trimless pinhole downlights &amp; curtain pockets.</td>
-              <td>Heavy-gauge galvanized framing, rigid radius templates, Level-5 skimming inspected under grazing poolside daylight.</td>
+              <td><strong>Gypsum Works &amp; Curved Ceilings</strong></td>
+              <td>Sculpted curved gypsum bulkheads, elliptical &amp; circular dark-mirror ceiling recesses, continuous curved-corner black shadow-gap channels, recessed curtain pockets &amp; partitions.</td>
+              <td>Heavy-gauge galvanized framing, rigid radius templates, and slab-anchored heavy chandelier bracing.</td>
             </tr>
             <tr>
-              <td><strong>Corridors &amp; Feature Accent Walls</strong></td>
-              <td>Curved-radius wood wall cladding, concealed-hinge flush doors, concave vertical bronze accent reveal &amp; warm-backlit dark feature wall elevation.</td>
-              <td>Flush jamb tolerances, hidden fixings, and accessible concealed LED driver routing.</td>
+              <td><strong>Architectural Lighting &amp; Concealed LEDs</strong></td>
+              <td>Trimless recessed pinhole spotlights, linear shadow-gap tracks, warm backlit LED coves (bar arch, hallway accent wall, fluted TV lounge, ceiling perimeters) &amp; chandelier integration.</td>
+              <td>Concealed wiring conduits, accessible hidden LED driver points, and glare-free beam calibration.</td>
             </tr>
             <tr>
-              <td><strong>Poolside Bar / Entertaining Pantry</strong></td>
-              <td>Curved-arch backlit marble &amp; wood wall cladding, integrated floating shelving, fluted curved bar island with brushed metallic trim, matte lower cabinetry &amp; shadow-gap soffit.</td>
-              <td>Clean alignment between joinery, stone slabs, concealed warm LED channels, and floor-to-ceiling sliding pool glazing.</td>
+              <td><strong>Full Interior Painting &amp; Finishing</strong></td>
+              <td>Multi-coat Level-5 plaster skimming, primer sealing, and smooth sprayed matte interior painting across all curved ceilings, walls, shadow reveals, and architectural transitions.</td>
+              <td>Zero seam shadows or roller texture under direct natural light from full-height poolside glazing.</td>
             </tr>
             <tr>
-              <td><strong>Private Family TV Lounge</strong></td>
-              <td>Large-format stone/porcelain TV wall, warm backlit vertical fluted wood base, curved dark walnut corner column &amp; full-height matte vertical wall panels.</td>
-              <td>Zero exposed wiring, balanced indirect wash lighting, and tight shadow-joint reveals from floor to ceiling.</td>
+              <td><strong>Poolside Bar &amp; Private Stone TV Lounge</strong></td>
+              <td>Curved-arch backlit marble &amp; wood bar wall, floating shelves, fluted curved bar island, large-format stone/porcelain lounge TV wall, backlit fluted wood base &amp; curved walnut corner column.</td>
+              <td>Tight trade coordination combining joinery, stone, concealed cabling, LED lighting, and paint finishes.</td>
             </tr>
           </tbody>
         </table>
@@ -427,9 +434,9 @@ ${buildEnSchema()}
 
     </div></article></main><footer><div><span class="wordmark">NASAQ <span lang="ar">نسق</span></span><p>Spaces in harmony.</p><p class="small">NASAQ Interior Design Implementation Works – L.L.C – S.P.C<br>Abu Dhabi, United Arab Emirates</p></div><div><a href="tel:+971505334861">+971 50 533 4861</a><a href="mailto:info@nasaqfitout.ae">info@nasaqfitout.ae</a><a href="mailto:ossama@nasaqfitout.ae">ossama@nasaqfitout.ae</a><a href="https://www.instagram.com/nasaq.fitout/" target="_blank" rel="noopener noreferrer">Instagram · @nasaq.fitout</a><a href="https://www.linkedin.com/company/nasaq-fitout" target="_blank" rel="noopener noreferrer">LinkedIn · NASAQ</a><a href="https://share.google/jD1fYkpZ96pX0pQPN" target="_blank" rel="noopener noreferrer">Google Maps · NASAQ Profile</a></div><div><a href="/services/">Our services</a><a href="/completed-projects/">Completed Projects</a><a href="/projects/">3D Concepts</a><a href="/insights/">Insights &amp; Guides</a><a href="/about/">About NASAQ</a><a href="/contact/">Request an itemized quotation</a><p class="small">© 2026 NASAQ</p></div></footer><a class="floating" href="https://wa.me/971505334861?text=Hello%20NASAQ%2C%20I%20saw%20your%20Al%20Barari%20Dubai%20modern%20villa%20fit-out%20case%20study%20and%20would%20like%20to%20request%20an%20itemized%20quotation." aria-label="Contact NASAQ on WhatsApp">WhatsApp</a></body></html>`;
 
-const AR_HTML = `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي | تشطيب معماري متكامل | نسق</title><meta name="description" content="دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق 100% من أعمال الفيت آوت المعماري المبني بالتعاون مع المقاول الرئيسي (باستثناء الأثاث المنفصل) — تكسيات خشبية وMDF مضلعة ومنحنية مزدوجة الارتفاع، أسقف جبسية بيضاوية ومنحنية بفواصل ظل، بار مطل على المسبح وصالة تلفاز حجرية مضاءة."><meta name="theme-color" content="#181918"><link rel="canonical" href="${AR_URL}"><link rel="alternate" hreflang="ar" href="${AR_URL}"><link rel="alternate" hreflang="en" href="${EN_URL}"><link rel="alternate" hreflang="x-default" href="${EN_URL}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/favicon.png"><link rel="stylesheet" href="/style.css?v=8"><meta name="geo.region" content="AE-DU"><meta name="geo.placename" content="البراري، دبي"><meta name="geo.position" content="25.0972;55.3175"><meta name="ICBM" content="25.0972, 55.3175"><meta property="og:type" content="article"><meta property="og:site_name" content="نسق | NASAQ"><meta property="og:locale" content="ar_AE"><meta property="og:locale:alternate" content="en_AE"><meta property="og:title" content="تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي | تشطيب معماري متكامل | نسق"><meta property="og:description" content="دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق 100% من أعمال الفيت آوت المعماري المبني بالتعاون مع المقاول الرئيسي (باستثناء الأثاث المنفصل)."><meta property="og:url" content="${AR_URL}"><meta property="og:image" content="${HERO_ABS}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي | تشطيب معماري متكامل | نسق"><meta name="twitter:description" content="دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق 100% من أعمال الفيت آوت المعماري المبني بالتعاون مع المقاول الرئيسي."><meta name="twitter:image" content="${HERO_ABS}"><script type="application/ld+json">
+const AR_HTML = `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي | تشطيب معماري متكامل | نسق</title><meta name="description" content="دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق كافة خدمات الفيت آوت والتشطيب الداخلي بالتعاون مع المقاول الرئيسي — التكسيات الجدارية، الإضاءة المعمارية، أعمال الجبس والأسقف المنحنية، والدهانات الكاملة (كل شيء باستثناء الأثاث المنفصل)."><meta name="theme-color" content="#181918"><link rel="canonical" href="${AR_URL}"><link rel="alternate" hreflang="ar" href="${AR_URL}"><link rel="alternate" hreflang="en" href="${EN_URL}"><link rel="alternate" hreflang="x-default" href="${EN_URL}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/assets/favicon.png"><link rel="stylesheet" href="/style.css?v=8"><meta name="geo.region" content="AE-DU"><meta name="geo.placename" content="البراري، دبي"><meta name="geo.position" content="25.0972;55.3175"><meta name="ICBM" content="25.0972, 55.3175"><meta property="og:type" content="article"><meta property="og:site_name" content="نسق | NASAQ"><meta property="og:locale" content="ar_AE"><meta property="og:locale:alternate" content="en_AE"><meta property="og:title" content="تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي | تشطيب معماري متكامل | نسق"><meta property="og:description" content="دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق كافة خدمات الفيت آوت والتشطيب الداخلي — التكسيات الجدارية، الإضاءة المعمارية، الجبس، والدهانات الكاملة (باستثناء الأثاث المنفصل)."><meta property="og:url" content="${AR_URL}"><meta property="og:image" content="${HERO_ABS}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي | تشطيب معماري متكامل | نسق"><meta name="twitter:description" content="دراسة حالة لفيلا مودرن فاخرة خاصة في البراري بدبي: نفّذت شركة نسق 100% من أعمال الفيت آوت المعماري المبني بالتعاون مع المقاول الرئيسي."><meta name="twitter:image" content="${HERO_ABS}"><script type="application/ld+json">
 ${buildArSchema()}
-</script><script src="/app.js?v=2" defer></script></head><body><a class="skip" href="#main">تخطي إلى المحتوى</a><header><a class="brand" href="/ar/" aria-label="الرئيسية نسق"><img src="/assets/logo.svg" alt="شعار شركة نسق لتنفيذ التصميم الداخلي والديكور" width="500" height="500"></a><nav aria-label="التنقل الرئيسي"><a href="/ar/services/">الخدمات</a><a href="/ar/completed-projects/">المشاريع المنفذة</a><a href="/ar/projects/">تصاميم 3D</a><a href="/ar/insights/">المقالات</a><a href="/ar/about/">من نحن</a><a href="/ar/contact/">اتصل بنا</a></nav><a class="lang-switch" href="/insights/${SLUG}/" aria-label="English Version">English</a><a class="navcta" href="https://wa.me/971505334861?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D9%86%D8%B3%D9%82%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%81%D9%8A%D9%84%D8%A7%20%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B1%D9%8A%20%D9%81%D9%8A%20%D8%AF%D8%A8%D9%8A%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9.">طلب استشارة</a><button id="menu" aria-label="افتح القائمة" aria-expanded="false">القائمة</button></header><main id="main"><div class="breadcrumbs"><a href="/ar/">الرئيسية</a> / <a href="/ar/insights/">المقالات وقصص النجاح</a> / <span>فيلا مودرن فاخرة في البراري، دبي</span></div><article class="article-container"><div class="article-header"><span class="article-badge">البراري، دبي · فيلا مودرن فاخرة · تنفيذ فيت آوت معماري متكامل</span><h1>تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي: تشطيب معماري متكامل بالتعاون مع المقاول الرئيسي</h1><div class="article-meta-row"><span>إعداد فريق الهندسة والتنفيذ في نسق</span><span>•</span><span>قراءة 8 دقائق</span><span>•</span><span>البراري، دبي</span><span>•</span><span>نُشر ديسمبر 2026</span></div></div><img class="article-featured-img" src="${HERO_IMG}" alt="صورة حقيقية لصالة معيشة مودرن فاخرة مزدوجة الارتفاع في البراري بدبي بتكسيات خشبية وMDF مضلعة ومنحنية تحيط ببئر المصعد وجدار تلفاز كامل الارتفاع وأسقف جبسية منحنية" width="900" height="1200" style="max-height:580px;object-fit:cover;" loading="eager"><p class="nasaq-hero-caption" style="font-size:13px;color:#62635d;margin:-18px 0 24px 0;line-height:1.55;"><strong>صورة حقيقية بعد التسليم — فيلا خاصة في البراري، دبي:</strong> صالة استقبال مزدوجة الارتفاع توثّق تنفيذ شركة نسق لـ 100% من الأعمال المعمارية والفيت آوت المبني بالتعاون مع المقاول الرئيسي (باستثناء الأثاث المنفصل) — تكسيات MDF وخشب مضلع ومنحني لبئر المصعد عبر الطابقين، جدار تلفاز بارتفاع مزدوج، وأسقف جبسية منحنية بإضاءات مدمجة.</p><div class="article-content">
+</script><script src="/app.js?v=2" defer></script></head><body><a class="skip" href="#main">تخطي إلى المحتوى</a><header><a class="brand" href="/ar/" aria-label="الرئيسية نسق"><img src="/assets/logo.svg" alt="شعار شركة نسق لتنفيذ التصميم الداخلي والديكور" width="500" height="500"></a><nav aria-label="التنقل الرئيسي"><a href="/ar/services/">الخدمات</a><a href="/ar/completed-projects/">المشاريع المنفذة</a><a href="/ar/projects/">تصاميم 3D</a><a href="/ar/insights/">المقالات</a><a href="/ar/about/">من نحن</a><a href="/ar/contact/">اتصل بنا</a></nav><a class="lang-switch" href="/insights/${SLUG}/" aria-label="English Version">English</a><a class="navcta" href="https://wa.me/971505334861?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D9%86%D8%B3%D9%82%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%81%D9%8A%D9%84%D8%A7%20%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B1%D9%8A%20%D9%81%D9%8A%20%D8%AF%D8%A8%D9%8A%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9.">طلب استشارة</a><button id="menu" aria-label="افتح القائمة" aria-expanded="false">القائمة</button></header><main id="main"><div class="breadcrumbs"><a href="/ar/">الرئيسية</a> / <a href="/ar/insights/">المقالات وقصص النجاح</a> / <span>فيلا مودرن فاخرة في البراري، دبي</span></div><article class="article-container"><div class="article-header"><span class="article-badge">البراري، دبي · فيلا مودرن فاخرة · تنفيذ فيت آوت معماري متكامل</span><h1>تنفيذ فيت آوت فيلا مودرن فاخرة في البراري، دبي: تشطيب معماري متكامل بالتعاون مع المقاول الرئيسي</h1><div class="article-meta-row"><span>إعداد فريق الهندسة والتنفيذ في نسق</span><span>•</span><span>قراءة 8 دقائق</span><span>•</span><span>البراري، دبي</span><span>•</span><span>نُشر ديسمبر 2026</span></div></div><img class="article-featured-img" src="${HERO_IMG}" alt="صورة حقيقية لصالة معيشة مودرن فاخرة مزدوجة الارتفاع في البراري بدبي بتكسيات خشبية وMDF مضلعة ومنحنية تحيط ببئر المصعد وجدار تلفاز كامل الارتفاع وأسقف جبسية منحنية" width="900" height="1200" style="max-height:580px;object-fit:cover;" loading="eager"><p class="nasaq-hero-caption" style="font-size:13px;color:#62635d;margin:-18px 0 24px 0;line-height:1.55;"><strong>صورة حقيقية بعد التسليم — فيلا خاصة في البراري، دبي:</strong> صالة استقبال مزدوجة الارتفاع توثّق تنفيذ شركة نسق لكافة أعمال الفيت آوت والتشطيب الداخلي بالتعاون مع المقاول الرئيسي — <strong>التكسيات الجدارية، الإضاءة المعمارية والإنارة المخفية، أعمال الجبس والأسقف المنحنية، والدهانات الكاملة (كل شيء باستثناء الأثاث المنفصل)</strong>.</p><div class="article-content">
 
       <!-- بطاقة ملخص المشروع -->
       <div class="callout" style="background:#222321;color:#fff;border-color:var(--bronze);margin-bottom:35px;">
@@ -442,12 +449,12 @@ ${buildArSchema()}
           <div><strong style="color:#fff;">الطراز المعماري:</strong> مودرن فائق الفخامة بمنحنيات معمارية ناعمة</div>
           <div><strong style="color:#fff;">طبيعة التعاقد:</strong> تنفيذ فيت آوت تخصصي بالتعاون مع المقاول الرئيسي</div>
           <div><strong style="color:#fff;">سياسة الخصوصية:</strong> مسكن خاص (هوية المالك والمقاول الرئيسي محفوظة بالسرية التامة)</div>
-          <div><strong style="color:#fff;">نطاق التنفيذ الدقيق:</strong> 100% من التشطيب المعماري الداخلي المبني الظاهر في الصور (باستثناء الأثاث المنفصل): تكسيات MDF وخشب مضلع ومنحني مزدوج الارتفاع، أبواب مخفية، أسقف جبسية منحنية وتجاويف بيضاوية بمرايا داكنة، قنوات ظل سوداء، بار المسبح المعماري، جدار التلفاز الحجري المضاء ودهانات Level-5</div>
+          <div><strong style="color:#fff;">نطاق التنفيذ الدقيق:</strong> تنفيذ كافة خدمات الفيت آوت الداخلي في الموقع — <strong>التكسيات الجدارية، الإضاءة المعمارية، أعمال الجبس، والدهانات الكاملة</strong> (كل ما يظهر في الصور باستثناء الأثاث المنفصل): تكسيات MDF وخشب مضلع ومنحني مزدوج الارتفاع، أبواب مخفية، أسقف جبسية منحنية وتجاويف بيضاوية بمرايا داكنة، قنوات ظل سوداء، إنارات غاطسة ومخفية وتدعيم الثريات، بار المسبح، جدار التلفاز الحجري ودهانات Level-5</div>
           <div><strong style="color:#fff;">فريق التنفيذ:</strong> فريق نسق — خبرة 11 عاماً بقيادة أسامة التبيلي · مورّد مسجّل لدى حكومة أبوظبي (رقم المورّد في منصة ADGPG: 208229)</div>
         </div>
       </div>
 
-      <p class="article-lead">في أرقى مجتمعات الفلل الفاخرة بدبي مثل <strong>البراري (Al Barari)</strong>، تُقاس الفخامة الحقيقية بدقة نقاط التلاقي: تكسية خشبية مضلعة ومنحنية تلتف حول بئر مصعد بارتفاع طابقين دون أي فجوة في الوصلات، أو قناة ظل سوداء دقيقة (Shadow Gap) تنعطف بانسيابية حول سقف جبسي منحني، أو تجويف سقف بيضاوي بمرآة داكنة يتوسط صالة الطعام المطلة على المسبح. في هذه الفيلا الخاصة بالبراري، عملت شركة نسق جنباً إلى جنب مع المقاول الرئيسي لتنفيذ <strong>100% من أعمال الفيت آوت المعماري المبني</strong> (باستثناء الأثاث المنفصل).</p>
+      <p class="article-lead">في أرقى مجتمعات الفلل الفاخرة بدبي مثل <strong>البراري (Al Barari)</strong>، تُقاس الفخامة الحقيقية بتكامل كافة بنود التشطيب: تكسية خشبية مضلعة ومنحنية تلتف حول بئر مصعد بارتفاع طابقين دون أي فجوة، قناة ظل سوداء دقيقة (Shadow Gap) تنعطف حول سقف جبسي منحني، إنارة معمارية دافئة تبرز تفاصيل الحجر والأقواس، ودهانات مصقولة بمستوى Level-5 خالية من أي تموّج تحت ضوء النهار المباشر. في هذه الفيلا الخاصة بالبراري، عملت شركة نسق مع المقاول الرئيسي لتنفيذ <strong>كافة خدمات الفيت آوت الداخلي — التكسيات الجدارية، الإضاءة والإنارة المعمارية، أعمال الجبس، والدهانات الكاملة — كل شيء باستثناء الأثاث المنفصل</strong>.</p>
 
       <p>تقوم هوية شركة نسق على مبدأ واضح: <strong>تنفيذ فيت آوت متكامل — متخصصون في الأعمال الكلاسيكية والفنية</strong>. وإلى جانب تميّزنا المعروف في النحت اليدوي للجبس المغربي والمجالس الكلاسيكية والنيوكلاسيك، يثبت مشروع البراري في دبي تطبيق الانضباط الميداني ذاته على <strong>العمارة المودرن الفائقة</strong> — بتحويل المخططات المعتمدة وتصاميم 3D وجداول الكميات إلى واقع مبني بدقة الليزر حتى التسليم النهائي.</p>
 
@@ -505,41 +512,48 @@ ${buildArSchema()}
         </div>
       </div>
 
-      <h2>4. مصفوفة نطاق التنفيذ المعماري المبني (فيلا البراري، دبي)</h2>
+      <h2>4. أعمال الإضاءة المعمارية الكاملة والدهانات الداخلية بمستوى Level-5</h2>
+      <p>يتطلب الوصول إلى تشطيب مودرن فائق الدقة إدارة <strong>الجبس والتكسيات الجدارية والإضاءة والدهانات تحت فريق تنفيذ واحد مترابط</strong> لتفادي أي تعارض بين المقاولين. في فيلا البراري بدبي، نفّذت نسق حزمة الإضاءة المعمارية والدهانات الكاملة من الجبس الخام حتى التسليم النهائي:</p>
+      <ul style="padding-right:20px;font-size:15.5px;color:#333;line-height:1.85;margin-bottom:28px;">
+        <li><strong>تنفيذ الإضاءة والإنارة المعمارية الكاملة:</strong> تركيب السبوت لايت الغاطسة بلا إطار (Trimless Pinhole) بمحاذاة ليزرية دقيقة، قنوات الإنارة الخطية السوداء المدمجة، شرائط الـ LED الدافئة المخفية خلف قوس الرخام بالبار، وجدار الممر الداكن، وقاعدة التلفاز الخشبية المضلعة، وتجاويف الستائر، بالإضافة إلى التدعيم الإنشائي وتعليق الثريات المتدلية عبر الطابقين وفوق صالة الطعام.</li>
+        <li><strong>أعمال الدهانات الكاملة وتشطيب Level-5:</strong> معالجة الفواصل بشريط الفايبر جلاس، وتطبيق عدة طبقات من معجون التسوية الكامل (Level-5) والصنفرة الدقيقة لجميع الأسقف الجبسية المنحنية والتجاويف البيضاوية والجدران والممرات، مع الأساس المقاوم للقلويات ودهان الرش المطفي المتجانس المفحوص تحت إضاءة الشمس الطبيعية القادمة من واجهات المسبح الزجاجية.</li>
+      </ul>
+
+      <h2>5. مصفوفة كافة الخدمات المنفذة في الموقع (فيلا البراري، دبي)</h2>
       <div class="data-table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>المنطقة الداخلية</th>
-              <th>الأعمال المبنية المنفذة من شركة نسق</th>
+              <th>بند الخدمة / المنطقة</th>
+              <th>كافة الأعمال المنفذة من شركة نسق (كل شيء باستثناء الأثاث المنفصل)</th>
               <th>معيار الدقة الميدانية</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>الصالة الرئيسية مزدوجة الارتفاع والميزانين</strong></td>
-              <td>جدار تلفاز MDF وخشب مضلع ومنحني بارتفاع مزدوج، تكسية بئر المصعد لطابقين، ألواح ميزانين بفواصل ظل، وتجويف دائري بمرآة داكنة وتدعيم للثريا.</td>
-              <td>استقامة ليزرية عبر طابقين، زوايا خشبية منحنية بلا وصلات مكشوفة، وإخفاء تام لتمديدات الشاشة.</td>
+              <td><strong>التكسيات الجدارية والأبواب المخفية</strong></td>
+              <td>جدار تلفاز MDF وخشب مضلع ومنحني بارتفاع مزدوج، تكسية بئر المصعد لطابقين، ألواح الميزانين، تكسيات الممرات المنحنية والأبواب المخفية بمفصلات غاطسة.</td>
+              <td>استقامة ليزرية عبر طابقين، زوايا خشبية منحنية بلا وصلات مكشوفة، وتثبيت مخفي بالكامل.</td>
             </tr>
             <tr>
-              <td><strong>صالة الطعام والأسقف المفتوحة</strong></td>
-              <td>سقوطات جبسية منحنية، تجويف سقف بيضاوي بمرآة داكنة، قنوات ظل سوداء منحنية الزوايا، إنارات غاطسة بلا إطار وتجاويف ستائر مخفية.</td>
-              <td>هياكل مجلفنة ثقيلة، قوالب انحناء محكمة، ومعجون Level-5 مفحوص تحت إضاءة النهار الجانبية.</td>
+              <td><strong>أعمال الجبس والأسقف المنحنية</strong></td>
+              <td>سقوطات جبسية منحنية، تجاويف سقف دائرية وبيضاوية بمرايا داكنة، قنوات ظل سوداء منحنية الزوايا (Shadow Gaps)، وتجاويف ستائر وقواطع جبسية.</td>
+              <td>هياكل مجلفنة ثقيلة، قوالب انحناء محكمة، وتدعيم فولاذي للثريات الثقيلة بالسقف الخرساني.</td>
             </tr>
             <tr>
-              <td><strong>الممرات والجدران الديكورية</strong></td>
-              <td>تكسيات جدارية خشبية منحنية الزوايا، أبواب مخفية بمفصلات غاطسة، تجويف معدني مقعّر، وجدار داكن بإضاءة خلفية دافئة.</td>
-              <td>محاذاة دقيقة لحلوق الأبواب، تثبيت مخفي، ومسارات صيانة قابلة للوصول لمحولات الـ LED.</td>
+              <td><strong>الإضاءة المعمارية والإنارة المخفية</strong></td>
+              <td>سبوت لايت غاطسة بلا إطار، مسارات خطية، إنارة LED دافئة مخفية (قوس البار، جدار الممر، صالة التلفاز المضلعة، ومحيط الأسقف) وتركيب الثريات.</td>
+              <td>إخفاء كامل للتمديدات، منافذ صيانة مخفية لمحولات الـ LED، وتوزيع ضوئي مريح خالٍ من الوهج.</td>
             </tr>
             <tr>
-              <td><strong>البار والبانتري المطل على المسبح</strong></td>
-              <td>تجويف رخامي وخشبي مقوس مضاء، رفوف عائمة، جزيرة بار منحنية مضلعة بحافة معدنية، خزائن مطفية وسقف بقناة ظل منحنية.</td>
-              <td>تكامل هندسي بين النجارة والرخام والإضاءة المخفية والواجهات الزجاجية المطلة على المسبح.</td>
+              <td><strong>الدهانات الداخلية الكاملة (Level-5)</strong></td>
+              <td>معجون تسوية كامل متعدد الطبقات، عزل بالأساس، ودهان داخلي مطفي بالرش لجميع الأسقف المنحنية والجدران وقنوات الظل والممرات.</td>
+              <td>سطح متجانس بلا أي آثار وصلات أو تموّجات تحت الإضاءة الطبيعية المباشرة من واجهات المسبح.</td>
             </tr>
             <tr>
-              <td><strong>صالة التلفاز العائلية الخاصة</strong></td>
-              <td>جدار تلفاز حجري كبير الحجم، شرائح خشبية مضلعة بإضاءة مخفية، عمود زاوية منحني بلون الجوز وتكسيات جدارية مطفية كاملة الارتفاع.</td>
-              <td>إخفاء كامل للأسلاك، توزيع ضوئي ناعم غير مباشر، وفواصل ظل متساوية من الأرضية حتى السقف.</td>
+              <td><strong>بار المسبح وصالة التلفاز الحجرية</strong></td>
+              <td>تجويف رخامي وخشبي مقوس مضاء، رفوف عائمة، جزيرة بار منحنية مضلعة، جدار تلفاز حجري كبير الحجم، شرائح خشب مضلع مضاءة وعمود زاوية جوزي منحني.</td>
+              <td>تكامل هندسي دقيق بين النجارة والرخام والتمديدات المخفية والإضاءة والدهانات النهائية.</td>
             </tr>
           </tbody>
         </table>
